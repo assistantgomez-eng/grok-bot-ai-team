@@ -1,0 +1,7 @@
+time	actor	event	order_id	detail
+2026-01-01 09:00	planner	START EX-0001 eta 09:30	plan.md	EXAMPLE ROW (fictional): draft the weekly plan
+2026-01-01 09:05	reviewer	START EX-0002 eta 09:20	checklist.md	EXAMPLE ROW (fictional): review checklist
+2026-01-01 09:18	reviewer	DONE EX-0002	checklist.md	EXAMPLE ROW (fictional) | checklist.md:sha12=0123456789ab
+2026-01-01 09:25	planner	BLOCKED EX-0001	-	EXAMPLE ROW (fictional): waiting for input from a human
+2026-01-01 09:40	planner	UNBLOCK EX-0001	-	EXAMPLE ROW (fictional): input received
+2026-01-01 10:02	planner	DONE EX-0001	plan.md	EXAMPLE ROW (fictional) | plan.md:sha12=ba9876543210
